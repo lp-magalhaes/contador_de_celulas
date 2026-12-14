@@ -1,4 +1,6 @@
 streamlit
 opencv-python-headless
-pandas
 numpy
+pandas
+pillow
+streamlit-drawable-canvas

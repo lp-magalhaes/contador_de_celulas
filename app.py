@@ -7,8 +7,8 @@ from streamlit_drawable_canvas import st_canvas
 
 st.set_page_config(page_title="Analisador de Células Interativo", layout="wide", page_icon="🔬")
 
-st.title("🔬 Analisador de Células Inteligente + Edição Manual")
-st.write("Processamento automatizado com ferramenta interativa para adicionar células perdidas ou remover falsos positivos.")
+st.title("🔬 Contador de Células")
+st.write("Processamento automatizado com ferramenta interativa para adicionar células perdidas ou remover falsos positivos. Para adicionar ou remover células clique no centro do local e o sistema realiza o processo automaticamente.")
 
 # Inicializa o estado da sessão para armazenar as células detectadas e editadas
 if "dados_imagens" not in st.session_state:
